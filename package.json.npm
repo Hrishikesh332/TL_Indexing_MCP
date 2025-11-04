@@ -1,0 +1,37 @@
+{
+  "name": "twelvelabs-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP (Model Context Protocol) server for TwelveLabs video indexing and analysis",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc && node build/index.js",
+    "start": "node build/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "twelvelabs",
+    "video-indexing",
+    "video-analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fastmcp": "^1.21.0",
+    "zod": "^3.24.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.24",
+    "@types/cors": "^2.8.17",
+    "typescript": "^5.8.2",
+    "tsx": "^4.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
+

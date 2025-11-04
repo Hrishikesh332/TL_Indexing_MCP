@@ -1,0 +1,57 @@
+{
+  "name": "twelvelabs-mcp-server",
+  "module": "src/index.ts",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "MCP (Model Context Protocol) server for TwelveLabs video indexing and analysis",
+  "private": false,
+  "main": "build/index.js",
+  "files": [
+    "src/",
+    "build/",
+    "tsconfig.json",
+    "README.md",
+    "LICENSE",
+    "env.example"
+  ],
+  "scripts": {
+    "start": "node build/index.js",
+    "build": "npx tsc --outDir build && node -e \"console.log('Build complete!')\"",
+    "build:http": "npx tsc --outDir build",
+    "dev": "npx tsx watch src/index.ts",
+    "start:src": "npx tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "twelvelabs",
+    "video-indexing",
+    "video-analysis",
+    "server",
+    "ai",
+    "agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.17.24",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@valibot/to-json-schema": "^1.0.0",
+    "effect": "^3.14.4",
+    "typescript": "^5.8.2"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "fastmcp": "^1.21.0",
+    "zod": "^3.24.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
